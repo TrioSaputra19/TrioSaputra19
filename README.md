@@ -4,7 +4,7 @@
 
 ![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=180&section=header&text=TRIO%20SAPUTRA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Digital%20Experiences&descAlignY=60&descSize=16)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;Mobile+App+Development;Exploring+AI+Agents;Building+Digital+Solutions;Always+Learning+New+Technologies)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;Mobile+App+Development;Exploring+AI+Agents;AI+Powered+Development;Building+Digital+Solutions)
 
 ---
 
@@ -14,13 +14,15 @@ Hello! I'm **Trio Saputra**, an Informatics student at **Universitas Dehasen Ben
 
 I'm passionate about software development, especially building modern web applications, mobile applications, and exploring Artificial Intelligence.
 
-I enjoy learning new technologies, developing practical solutions, and leveraging AI-powered tools to improve my development workflow.
+I enjoy learning new technologies, designing application interfaces, developing practical solutions, and leveraging AI-powered tools to improve my development workflow.
 
 - 🎓 Informatics Student at Universitas Dehasen Bengkulu.
 - 💻 Web Development: PHP, Laravel, JavaScript, React.js, Next.js.
 - 📱 Mobile Development: Flutter and Dart.
 - ⚙️ Backend Development: PHP Native and REST API.
 - 🗄️ Database Management: MySQL and Firebase.
+- 🎨 UI/UX Design: Figma and Google Stitch.
+- 📐 System Modeling: UML and ERD using diagrams.net.
 - 🤖 Exploring AI Agents and Agentic Development.
 - 🧠 Interested in LLMs, Prompt Engineering, and AI Automation.
 - 🌱 Always learning and improving my development skills.
@@ -37,10 +39,10 @@ I enjoy learning new technologies, developing practical solutions, and leveragin
 | Category | Technologies |
 |:---:|:---|
 | **Languages** | ![Languages](https://skillicons.dev/icons?i=js,ts,python,dart,php,html,css) |
-| **Frontend** | ![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap) |
-| **Backend & Mobile** | ![Backend and Mobile](https://skillicons.dev/icons?i=laravel,nodejs,flutter) |
-| **Database & Cloud** | ![Database and Cloud](https://skillicons.dev/icons?i=mysql,firebase,supabase) |
-| **Development Tools** | ![Development Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,postman) |
+| **Frontend** | ![Frontend](https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,bootstrap) |
+| **Backend & Mobile** | ![Backend & Mobile](https://skillicons.dev/icons?i=laravel,nodejs,flutter) |
+| **Database & Cloud** | ![Database & Cloud](https://skillicons.dev/icons?i=mysql,firebase,supabase) |
+| **Development Tools** | ![Development Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,figma) ![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=flat-square&logo=diagrams.net&logoColor=white) |
 
 ---
 
@@ -84,8 +86,40 @@ I enjoy learning new technologies, developing practical solutions, and leveragin
 | **Prompt Engineering** | Designing effective instructions for AI systems. |
 | **Context Engineering** | Organizing project context for AI coding agents. |
 | **Tool Calling** | Exploring AI interaction with external tools. |
+| **RAG Systems** | Exploring Retrieval-Augmented Generation architectures. |
 | **LLM API Integration** | Integrating AI capabilities into applications. |
 | **AI Automation** | Exploring intelligent workflows and automation. |
+
+---
+
+## ✦ AI DESIGN & SYSTEM MODELING
+
+*Combining AI-powered interface design with software system architecture.*
+
+### 🎨 AI UI/UX DESIGN
+
+![Google Stitch](https://img.shields.io/badge/Google_Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+- **Google Stitch** — Exploring AI-assisted UI generation for web and mobile applications.
+- **Figma** — Designing interfaces, layouts, and prototypes.
+- **UI/UX Design** — Exploring user-friendly and responsive interfaces.
+- **Design Systems** — Organizing consistent components, colors, and typography.
+- **AI Design Workflow** — Using AI to accelerate interface exploration and prototyping.
+
+### 📐 SYSTEM MODELING & DIAGRAMS
+
+![Draw.io](https://img.shields.io/badge/diagrams.net-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white)
+![UML](https://img.shields.io/badge/UML-SYSTEM_MODELING-2563EB?style=for-the-badge)
+![ERD](https://img.shields.io/badge/ERD-DATABASE_DESIGN-0F766E?style=for-the-badge)
+
+- **Use Case Diagram** — Modeling actors and system functionality.
+- **Activity Diagram** — Visualizing application workflows.
+- **Sequence Diagram** — Describing interactions between system components.
+- **Class Diagram** — Modeling object-oriented system structures.
+- **Entity Relationship Diagram (ERD)** — Designing database relationships.
+- **System Architecture** — Documenting application architecture and workflows.
+- **Technical Documentation** — Organizing software requirements and design documentation.
 
 ---
 
@@ -104,7 +138,7 @@ I enjoy learning new technologies, developing practical solutions, and leveragin
 
 | Project | Description | Technologies |
 |:---|:---|:---|
-| Kedai Caca & Chika | Mobile application for product management and customer ordering. | Flutter, PHP REST API, MySQL, Firebase |
+| Kedai Caca & Chika | Mobile application for product management and customer ordering. | Flutter, Firebase |
 
 ---
 
@@ -132,6 +166,8 @@ I enjoy learning new technologies, developing practical solutions, and leveragin
 - Exploring AI Agent development and LLM technologies.
 - Learning Agentic AI workflows and MCP.
 - Improving AI-assisted software development.
+- Exploring AI-powered UI/UX design with Google Stitch.
+- Improving system modeling and database design.
 - Contributing to open-source projects.
 - Building useful digital products and real-world solutions.
 
